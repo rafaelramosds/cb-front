@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "books": "Libros",
+    "profile": "Mi Perfil",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "logout": "Cerrar sesión",
+    "tagline": "El IMDb de los Libros"
+  },
+  "home": {
+    "title": "Descubre tu próximo libro favorito",
+    "subtitle": "Reseñas reales de lectores reales. Encuentra, valora y comparte.",
+    "heroTagline": "El IMDb de los Libros · by Controlbox",
+    "heroTitle": "Descubre tu próximo libro favorito",
+    "heroSubtitle": "Reseñas reales de lectores reales. Encuentra, valora y comparte.",
+    "searchPlaceholder": "Buscar por título, autor...",
+    "allCategories": "Todas",
+    "booksFound": "libros encontrados",
+    "forQuery": "para",
+    "noBooks": "Ningún libro encontrado.",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "page": "de",
+    "loadError": "Error al cargar libros. Intenta de nuevo.",
+    "loadErrorDesc": "Verifica si la API está corriendo e inténtalo de nuevo.",
+    "noBooksDesc": "Intenta otra búsqueda o categoría",
+    "ctaExplore": "Explorar catálogo",
+    "ctaRegister": "Crear cuenta gratis",
+    "recentlyAdded": "Añadidos recientemente",
+    "seeAll": "Ver todos",
+    "feature1Title": "Valora libros",
+    "feature1Desc": "Dale tu puntuación y escribe reseñas de los libros que has leído.",
+    "feature2Title": "Descubre nuevos títulos",
+    "feature2Desc": "Explora miles de libros obtenidos directamente de Open Library.",
+    "feature3Title": "Comunidad de lectores",
+    "feature3Desc": "Ve lo que piensan otros lectores y comparte tu opinión."
+  },
+  "pagination": {
+    "prev": "Anterior",
+    "next": "Siguiente"
+  },
+  "book": {
+    "reviews": "Reseñas",
+    "ratings": "valoraciones",
+    "rating": "valoración",
+    "notFound": "Libro no encontrado.",
+    "loginToReview": "para dejar una reseña.",
+    "loginLink": "Inicia sesión",
+    "summary": "Sinopsis"
+  },
+  "review": {
+    "leaveReview": "Dejar reseña",
+    "editReview": "Editar reseña",
+    "rating": "Valoración *",
+    "comment": "Comentario *",
+    "commentPlaceholder": "Escribe tu comentario (mínimo 10 caracteres)...",
+    "submit": "Enviar reseña",
+    "save": "Guardar",
+    "saving": "Guardando...",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar reseña?",
+    "noReviews": "Aún sin reseñas. ¡Sé el primero!",
+    "saveError": "Error al guardar la reseña."
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar sesión",
+      "subtitle": "¡Bienvenido de nuevo!",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "forgotPassword": "Olvidé mi contraseña",
+      "submit": "Iniciar sesión",
+      "submitting": "Iniciando...",
+      "noAccount": "¿No tienes cuenta?",
+      "register": "Regístrate",
+      "error": "Credenciales inválidas."
+    },
+    "register": {
+      "title": "Crear cuenta",
+      "subtitle": "Empieza a valorar tus libros favoritos.",
+      "username": "Nombre de usuario",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "passwordHint": "Mínimo 8 caracteres",
+      "submit": "Crear cuenta",
+      "submitting": "Creando...",
+      "hasAccount": "¿Ya tienes cuenta?",
+      "login": "Inicia sesión",
+      "error": "Error al crear la cuenta."
+    },
+    "forgotPassword": {
+      "title": "¿Olvidaste tu contraseña?",
+      "subtitle": "Ingresa tu correo y te enviaremos las instrucciones para restablecer tu contraseña.",
+      "email": "Correo electrónico",
+      "submit": "Enviar instrucciones",
+      "submitting": "Enviando...",
+      "success": "Si el correo está registrado, recibirás las instrucciones en breve.",
+      "rememberedPassword": "¿Recordaste tu contraseña?",
+      "login": "Inicia sesión",
+      "error": "Error al enviar el correo. Inténtalo de nuevo."
+    },
+    "resetPassword": {
+      "title": "Restablecer contraseña",
+      "subtitle": "Crea una nueva contraseña para tu cuenta.",
+      "newPassword": "Nueva contraseña",
+      "confirmPassword": "Confirmar contraseña",
+      "passwordHint": "Mínimo 8 caracteres",
+      "repeatHint": "Repite la nueva contraseña",
+      "submit": "Restablecer contraseña",
+      "submitting": "Guardando...",
+      "success": "¡Contraseña restablecida! Redirigiendo al inicio de sesión...",
+      "tokenError": "Token inválido o expirado.",
+      "requestNew": "Solicitar nuevo enlace"
+    }
+  },
+  "profile": {
+    "title": "Mi Perfil",
+    "editProfile": "Editar perfil",
+    "saveProfile": "Guardar",
+    "cancel": "Cancelar",
+    "logout": "Cerrar sesión",
+    "myReviews": "Mis Reseñas",
+    "noReviews": "Aún no has escrito ninguna reseña.",
+    "username": "Nombre de usuario",
+    "avatarUrl": "URL del avatar",
+    "avatarPlaceholder": "https://..."
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  }
+}

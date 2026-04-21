@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Início",
+    "books": "Livros",
+    "profile": "Meu Perfil",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "logout": "Sair",
+    "tagline": "O IMDb dos Livros"
+  },
+  "home": {
+    "title": "Descubra seu próximo livro favorito",
+    "subtitle": "Avaliações reais de leitores reais. Encontre, avalie e compartilhe.",
+    "heroTagline": "O IMDb dos Livros · by Controlbox",
+    "heroTitle": "Descubra seu próximo livro favorito",
+    "heroSubtitle": "Avaliações reais de leitores reais. Encontre, avalie e compartilhe.",
+    "searchPlaceholder": "Buscar por título, autor...",
+    "allCategories": "Todas",
+    "booksFound": "livros encontrados",
+    "forQuery": "para",
+    "noBooks": "Nenhum livro encontrado.",
+    "prev": "Anterior",
+    "next": "Próximo",
+    "page": "de",
+    "loadError": "Erro ao carregar livros. Tente novamente.",
+    "loadErrorDesc": "Verifique se a API está rodando e tente novamente.",
+    "noBooksDesc": "Tente outra busca ou categoria",
+    "ctaExplore": "Explorar catálogo",
+    "ctaRegister": "Criar conta grátis",
+    "recentlyAdded": "Adicionados recentemente",
+    "seeAll": "Ver todos",
+    "feature1Title": "Avalie livros",
+    "feature1Desc": "Dê sua nota e escreva resenhas para os livros que você leu.",
+    "feature2Title": "Descubra novos títulos",
+    "feature2Desc": "Explore milhares de livros buscados diretamente na Open Library.",
+    "feature3Title": "Comunidade de leitores",
+    "feature3Desc": "Veja o que outros leitores estão achando e compartilhe sua opinião."
+  },
+  "pagination": {
+    "prev": "Anterior",
+    "next": "Próximo"
+  },
+  "book": {
+    "reviews": "Avaliações",
+    "ratings": "avaliações",
+    "rating": "avaliação",
+    "notFound": "Livro não encontrado.",
+    "loginToReview": "para deixar uma avaliação.",
+    "loginLink": "Faça login",
+    "summary": "Sinopse"
+  },
+  "review": {
+    "leaveReview": "Deixar avaliação",
+    "editReview": "Editar avaliação",
+    "rating": "Nota *",
+    "comment": "Comentário *",
+    "commentPlaceholder": "Escreva seu comentário (mínimo 10 caracteres)...",
+    "submit": "Enviar avaliação",
+    "save": "Salvar",
+    "saving": "Salvando...",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "deleteConfirm": "Excluir avaliação?",
+    "noReviews": "Ainda sem avaliações. Seja o primeiro!",
+    "saveError": "Erro ao salvar avaliação."
+  },
+  "auth": {
+    "login": {
+      "title": "Entrar",
+      "subtitle": "Bem-vindo de volta!",
+      "email": "E-mail",
+      "password": "Senha",
+      "forgotPassword": "Esqueci minha senha",
+      "submit": "Entrar",
+      "submitting": "Entrando...",
+      "noAccount": "Não tem conta?",
+      "register": "Cadastre-se",
+      "error": "Credenciais inválidas."
+    },
+    "register": {
+      "title": "Criar conta",
+      "subtitle": "Comece a avaliar seus livros favoritos.",
+      "username": "Nome de usuário",
+      "email": "E-mail",
+      "password": "Senha",
+      "passwordHint": "Mínimo 8 caracteres",
+      "submit": "Criar conta",
+      "submitting": "Criando...",
+      "hasAccount": "Já tem conta?",
+      "login": "Entrar",
+      "error": "Erro ao criar conta."
+    },
+    "forgotPassword": {
+      "title": "Esqueceu a senha?",
+      "subtitle": "Informe seu e-mail e enviaremos as instruções de redefinição.",
+      "email": "E-mail",
+      "submit": "Enviar instruções",
+      "submitting": "Enviando...",
+      "success": "Se o e-mail estiver cadastrado, você receberá as instruções em breve.",
+      "rememberedPassword": "Lembrou a senha?",
+      "login": "Entrar",
+      "error": "Erro ao enviar e-mail. Tente novamente."
+    },
+    "resetPassword": {
+      "title": "Redefinir senha",
+      "subtitle": "Crie uma nova senha para sua conta.",
+      "newPassword": "Nova senha",
+      "confirmPassword": "Confirmar senha",
+      "passwordHint": "Mínimo 8 caracteres",
+      "repeatHint": "Repita a nova senha",
+      "submit": "Redefinir senha",
+      "submitting": "Salvando...",
+      "success": "Senha redefinida com sucesso! Redirecionando para o login...",
+      "tokenError": "Token inválido ou expirado.",
+      "requestNew": "Solicitar novo link"
+    }
+  },
+  "profile": {
+    "title": "Meu Perfil",
+    "editProfile": "Editar perfil",
+    "saveProfile": "Salvar",
+    "cancel": "Cancelar",
+    "logout": "Sair",
+    "myReviews": "Minhas Avaliações",
+    "noReviews": "Você ainda não fez nenhuma avaliação.",
+    "username": "Nome de usuário",
+    "avatarUrl": "URL do avatar",
+    "avatarPlaceholder": "https://..."
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  }
+}

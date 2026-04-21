@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Home",
+    "books": "Books",
+    "profile": "My Profile",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Sign Out",
+    "tagline": "The IMDb of Books"
+  },
+  "home": {
+    "title": "Discover your next favorite book",
+    "subtitle": "Real reviews from real readers. Find, rate and share.",
+    "heroTagline": "The IMDb of Books · by Controlbox",
+    "heroTitle": "Discover your next favorite book",
+    "heroSubtitle": "Real reviews from real readers. Find, rate and share.",
+    "searchPlaceholder": "Search by title, author...",
+    "allCategories": "All",
+    "booksFound": "books found",
+    "forQuery": "for",
+    "noBooks": "No books found.",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "of",
+    "loadError": "Error loading books. Please try again.",
+    "loadErrorDesc": "Check if the API is running and try again.",
+    "noBooksDesc": "Try another search or category",
+    "ctaExplore": "Explore catalog",
+    "ctaRegister": "Create free account",
+    "recentlyAdded": "Recently added",
+    "seeAll": "See all",
+    "feature1Title": "Rate books",
+    "feature1Desc": "Give your rating and write reviews for the books you've read.",
+    "feature2Title": "Discover new titles",
+    "feature2Desc": "Explore thousands of books fetched directly from Open Library.",
+    "feature3Title": "Readers community",
+    "feature3Desc": "See what other readers think and share your opinion."
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "book": {
+    "reviews": "Reviews",
+    "ratings": "ratings",
+    "rating": "rating",
+    "notFound": "Book not found.",
+    "loginToReview": "to leave a review.",
+    "loginLink": "Sign in",
+    "summary": "Summary"
+  },
+  "review": {
+    "leaveReview": "Leave a review",
+    "editReview": "Edit review",
+    "rating": "Rating *",
+    "comment": "Comment *",
+    "commentPlaceholder": "Write your comment (minimum 10 characters)...",
+    "submit": "Submit review",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteConfirm": "Delete review?",
+    "noReviews": "No reviews yet. Be the first!",
+    "saveError": "Error saving review."
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "subtitle": "Welcome back!",
+      "email": "Email",
+      "password": "Password",
+      "forgotPassword": "Forgot my password",
+      "submit": "Sign In",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "register": "Sign up",
+      "error": "Invalid credentials."
+    },
+    "register": {
+      "title": "Create account",
+      "subtitle": "Start rating your favorite books.",
+      "username": "Username",
+      "email": "Email",
+      "password": "Password",
+      "passwordHint": "Minimum 8 characters",
+      "submit": "Create account",
+      "submitting": "Creating...",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in",
+      "error": "Error creating account."
+    },
+    "forgotPassword": {
+      "title": "Forgot your password?",
+      "subtitle": "Enter your email and we'll send you reset instructions.",
+      "email": "Email",
+      "submit": "Send instructions",
+      "submitting": "Sending...",
+      "success": "If the email is registered, you'll receive instructions shortly.",
+      "rememberedPassword": "Remembered your password?",
+      "login": "Sign in",
+      "error": "Error sending email. Please try again."
+    },
+    "resetPassword": {
+      "title": "Reset password",
+      "subtitle": "Create a new password for your account.",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm password",
+      "passwordHint": "Minimum 8 characters",
+      "repeatHint": "Repeat your new password",
+      "submit": "Reset password",
+      "submitting": "Saving...",
+      "success": "Password reset successfully! Redirecting to login...",
+      "tokenError": "Invalid or expired token.",
+      "requestNew": "Request new link"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "editProfile": "Edit profile",
+    "saveProfile": "Save",
+    "cancel": "Cancel",
+    "logout": "Sign Out",
+    "myReviews": "My Reviews",
+    "noReviews": "You haven't written any reviews yet.",
+    "username": "Username",
+    "avatarUrl": "Avatar URL",
+    "avatarPlaceholder": "https://..."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  }
+}
